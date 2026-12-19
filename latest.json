@@ -1,8 +1,8 @@
 {
-  "version": "4.4.2",
-  "url": "https://github.com/karolbee/speechflow-release/releases/download/v4.4.2/SpeechFlow-Setup-4.4.2.exe",
-  "size": 65861536,
-  "sha256": "67719aec48b829a8414e182cade7fb81b329bcfa0a8c51a4a45f8caeb32acda2",
-  "notes": "SpeechFlow 4.4.2 – poprawka do 4.4: przy zaznaczaniu obszaru podpowiedź pokazuje właściwy tekst i nie przykrywa jej pasek nagrywania. Nowość w 4.4: zrzuty ekranu w trakcie dyktowania. Nowy przycisk aparatu na pasku: zaznaczasz fragment ekranu, a nagrywanie leci dalej. W tekście zostaje w tym miejscu znacznik [screenshot plik.png], a na końcu folder ze zrzutami, więc agent wie, którego obrazu dotyczy dany fragment. Zrzutów może być dowolnie dużo. Poza tym kliknięcie „Nagraj fragment ekranu” od razu włącza tryb schowka i znaczniki czasu (można to wyłączyć w Ustawieniach).",
-  "signature": "ireZI4vIYxGyvOfAl98NqAcKftTNT6/+MBFrDMaarNLJLG1KO2nPbk2ZPi9MMMKa0v6CNPTz6FsxeTEeS090DA=="
+  "version": "4.5.1",
+  "url": "https://github.com/karolbee/speechflow-release/releases/download/v4.5.1/SpeechFlow-Setup-4.5.1.exe",
+  "size": 65871952,
+  "sha256": "f519113b4163e1ba7023ea82a6c9bd828605a1fff0ced19367ca2657bbeab29d",
+  "notes": "SpeechFlow 4.5.1 – skróty klawiszowe guzików na pasku nagrywania. W trakcie dyktowania Ctrl+Shift (naciśnij i puść) robi zrzut ekranu. Każdemu innemu guzikowi można ustawić własny skrót: Ustawienia → Nagrywanie. Skróty działają tylko w trakcie dyktowania, a Ctrl+Shift+V i podobne działają jak zwykle. Poza tym SpeechFlow lepiej znosi mocno obciążony komputer: start nagrania nie opóźnia klawiatury.",
+  "signature": "DyEyUcltsOb7YtBRR7LMSIZ6nqVH8b939vVjZXJ3zK4QIk6tjQ9fUYmYoMYXyt4qjE8yiH4GGSjkc5GboBRbCg=="
 }
