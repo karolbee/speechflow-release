@@ -1,8 +1,8 @@
 {
-  "version": "4.4.0",
-  "url": "https://github.com/karolbee/speechflow-release/releases/download/v4.4.0/SpeechFlow-Setup-4.4.0.exe",
-  "size": 65857448,
-  "sha256": "8a22ef6ad7d38cd816090d3284be3f9e6ccfe279e7bcb09a44601930c79b2d21",
-  "notes": "SpeechFlow 4.4.0 – zrzuty ekranu w trakcie dyktowania. Nowy przycisk aparatu na pasku: zaznaczasz fragment ekranu, a nagrywanie leci dalej. W tekście zostaje w tym miejscu znacznik [screenshot plik.png], a na końcu folder ze zrzutami, więc agent wie, którego obrazu dotyczy dany fragment. Zrzutów może być dowolnie dużo. Poza tym kliknięcie „Nagraj fragment ekranu” od razu włącza tryb schowka i znaczniki czasu (można to wyłączyć w Ustawieniach).",
-  "signature": "Vq0t0I3Lrhjlkdft1zoau41sbWS4I8XEKPstT5+7OQZYn7oQQtFicycV+V4OABUPqX3wa0gA5bSBZyw19JoLAQ=="
+  "version": "4.4.2",
+  "url": "https://github.com/karolbee/speechflow-release/releases/download/v4.4.2/SpeechFlow-Setup-4.4.2.exe",
+  "size": 65861536,
+  "sha256": "67719aec48b829a8414e182cade7fb81b329bcfa0a8c51a4a45f8caeb32acda2",
+  "notes": "SpeechFlow 4.4.2 – poprawka do 4.4: przy zaznaczaniu obszaru podpowiedź pokazuje właściwy tekst i nie przykrywa jej pasek nagrywania. Nowość w 4.4: zrzuty ekranu w trakcie dyktowania. Nowy przycisk aparatu na pasku: zaznaczasz fragment ekranu, a nagrywanie leci dalej. W tekście zostaje w tym miejscu znacznik [screenshot plik.png], a na końcu folder ze zrzutami, więc agent wie, którego obrazu dotyczy dany fragment. Zrzutów może być dowolnie dużo. Poza tym kliknięcie „Nagraj fragment ekranu” od razu włącza tryb schowka i znaczniki czasu (można to wyłączyć w Ustawieniach).",
+  "signature": "ireZI4vIYxGyvOfAl98NqAcKftTNT6/+MBFrDMaarNLJLG1KO2nPbk2ZPi9MMMKa0v6CNPTz6FsxeTEeS090DA=="
 }
