@@ -1,8 +1,8 @@
 {
-  "version": "4.3.0",
-  "url": "https://github.com/karolbee/speechflow-release/releases/download/v4.3.0/SpeechFlow-Setup-4.3.0.exe",
-  "size": 65842560,
-  "sha256": "54f50da9afc25630a61bad9fe7391cdc83d262810a81691450632173966b8cef",
-  "notes": "SpeechFlow 4.3.0 – pasek nagrywania można zwinąć do małego mikrofonu (przycisk po lewej, zaraz za uchwytem). Zwinięty mikrofon pokazuje, że trwa nagrywanie, da się go przesuwać, a kliknięcie rozwija pełny pasek. SpeechFlow pamięta zwinięcie także po ponownym uruchomieniu.",
-  "signature": "x1q0iv9RFuS/+iL2DVqGmMdytDXAJCI0ZAJSyuIlti4HafF3DBeJVD0HfuyoY0LW9YNBXQ99vGlQQh/w4goSDA=="
+  "version": "4.4.0",
+  "url": "https://github.com/karolbee/speechflow-release/releases/download/v4.4.0/SpeechFlow-Setup-4.4.0.exe",
+  "size": 65857448,
+  "sha256": "8a22ef6ad7d38cd816090d3284be3f9e6ccfe279e7bcb09a44601930c79b2d21",
+  "notes": "SpeechFlow 4.4.0 – zrzuty ekranu w trakcie dyktowania. Nowy przycisk aparatu na pasku: zaznaczasz fragment ekranu, a nagrywanie leci dalej. W tekście zostaje w tym miejscu znacznik [screenshot plik.png], a na końcu folder ze zrzutami, więc agent wie, którego obrazu dotyczy dany fragment. Zrzutów może być dowolnie dużo. Poza tym kliknięcie „Nagraj fragment ekranu” od razu włącza tryb schowka i znaczniki czasu (można to wyłączyć w Ustawieniach).",
+  "signature": "Vq0t0I3Lrhjlkdft1zoau41sbWS4I8XEKPstT5+7OQZYn7oQQtFicycV+V4OABUPqX3wa0gA5bSBZyw19JoLAQ=="
 }
