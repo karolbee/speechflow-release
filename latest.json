@@ -1,8 +1,8 @@
 {
-  "version": "4.5.1",
-  "url": "https://github.com/karolbee/speechflow-release/releases/download/v4.5.1/SpeechFlow-Setup-4.5.1.exe",
-  "size": 65871952,
-  "sha256": "f519113b4163e1ba7023ea82a6c9bd828605a1fff0ced19367ca2657bbeab29d",
-  "notes": "SpeechFlow 4.5.1 – skróty klawiszowe guzików na pasku nagrywania. W trakcie dyktowania Ctrl+Shift (naciśnij i puść) robi zrzut ekranu. Każdemu innemu guzikowi można ustawić własny skrót: Ustawienia → Nagrywanie. Skróty działają tylko w trakcie dyktowania, a Ctrl+Shift+V i podobne działają jak zwykle. Poza tym SpeechFlow lepiej znosi mocno obciążony komputer: start nagrania nie opóźnia klawiatury.",
-  "signature": "DyEyUcltsOb7YtBRR7LMSIZ6nqVH8b939vVjZXJ3zK4QIk6tjQ9fUYmYoMYXyt4qjE8yiH4GGSjkc5GboBRbCg=="
+  "version": "4.6.1",
+  "url": "https://github.com/karolbee/speechflow-release/releases/download/v4.6.1/SpeechFlow-Setup-4.6.1.exe",
+  "size": 65874960,
+  "sha256": "27079fc8b954cf86bd02afaded19ea96de195f43802acfd830a5903166fe09ec",
+  "notes": "SpeechFlow 4.6.1 – poprawka: Enter i Esc znów kończą dyktowanie (nie działały od 4.5), a klik w pasek nagrywania nie zabiera już fokusu z pola, do którego wpisuje się tekst. Nowość: agenta można ustawić jako domyślnego (Ustawienia → Agenci) – na pasku pojawia się wtedy zielony guzik ▶, który jednym kliknięciem kończy dyktowanie i wysyła je do tego agenta.",
+  "signature": "0v+v1ImC7QPdGhJu+OIdnbmZCZgLuhr3Of6Nui6EfbojJunVr0XUrEVbrMe+2XXka/dJApdPU0wa1ZNQQjLqDQ=="
 }
